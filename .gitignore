@@ -1,0 +1,7 @@
+# 원고·사진은 올리지 않음 (규칙과 도구만 관리)
+*.txt
+*.zip
+_src_*/
+이미지_*/
+__pycache__/
+.claude/settings.local.json
